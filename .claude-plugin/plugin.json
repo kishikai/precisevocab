@@ -1,0 +1,12 @@
+{
+  "name": "precise-vocab",
+  "displayName": "Precise Vocab",
+  "version": "1.0.0",
+  "description": "Turns vague requests like \"make it smooth\" or \"feels off\" into precise domain terms with one pass/fail acceptance check. 20 domain references, 940 sourced entries.",
+  "homepage": "https://github.com/kishikai/precisevocab",
+  "repository": "https://github.com/kishikai/precisevocab",
+  "icon": "./assets/precise-vocab-icon.png",
+  "author": { "name": "kishikai" },
+  "license": "MIT",
+  "keywords": ["claude-code", "requirements", "acceptance-criteria", "vocabulary", "design", "prompting"]
+}

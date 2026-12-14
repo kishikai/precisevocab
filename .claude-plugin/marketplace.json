@@ -1,0 +1,12 @@
+{
+  "name": "precise-vocab",
+  "description": "Turns vague requests into precise domain terms with one pass/fail acceptance check.",
+  "owner": { "name": "kishikai" },
+  "plugins": [
+    {
+      "name": "precise-vocab",
+      "source": "./",
+      "description": "Vague request in, precise term plus a binary acceptance check out. 20 domains, 940 sourced entries."
+    }
+  ]
+}
